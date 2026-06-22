@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>inpares</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>inpares</h1>
+
+            <p>apresentaçaõ de numeros impares</p>
+
+            <label for="txt1">Digite o numero da inicial:</label>
+
+            <input type="text" id="txtInicial">
+
+            <label for="txt1">Digite o numero final:</label>
+
+            <input type="text" id="txtFinal">
+
+
+            <button onclick="botao_click()">somar impares</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var inicialTexto = document.getElementById("txtInicial").value;
+
+            var finalTexto= document.getElementById("txtFinal").value;
+
+            var inicial = parseInt(inicialTexto);
+
+            var final = parseInt(finalTexto);
+
+            var soma = 0;
+
+            for (var i = inicial; i <= final; i++) {
+
+                var resto = i % 2;
+               
+
+                if (resto > 0) {
+
+                    soma = soma + i;
+
+                    soma += i;
+                }
+
+            }
+
+            alert(soma);
+        }
+
+    </script>
+
+</body>
+</html>

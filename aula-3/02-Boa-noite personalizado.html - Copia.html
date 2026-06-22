@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Boa Noite personalizado</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Bom dia ,Boa tarde ou Boa noite</h1>
+
+            <p></p>
+
+         
+            <button onclick="botao_click()">Botão</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var HoraAtual = new Date().getHours();
+
+            if (HoraAtual < 12) {
+                alert("Bom dia");
+            }
+
+            else if (HoraAtual >= 12 && HoraAtual < 18) {
+                alerte("Boa tarde");
+            }
+
+            else if (HoraAtual >= 18) {
+                alert("Boa noite");
+            }
+            
+        }
+
+    </script>
+
+</body>
+</html>

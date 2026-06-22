@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Pagamento</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>pagamento</h1>
+
+            <p>Parágrafo</p>
+
+            <label for="txt1">Digite o nome do Funcionario:</label>
+
+            <input type="text" id="txtNome">
+
+
+            <label for="txt1">Digite o valor que ele recebe por Horas :</label>
+
+            <input type="number" id="txtValorHoras">
+
+            <label for="txt1">quantidade de horas trabalhada por mês:</label>
+
+            <input type="number" id="txtQuantidadeDeHoras">
+
+
+            <button onclick="botao_click()">calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var NomeFuncionario = document.getElementById("txtNome").value;
+
+            var ValorHoras = document.getElementById("txtValorHoras").value;
+
+            var quantidadeDeHoras = document.getElementById("txtQuantidadeDeHoras").value;
+
+            var ValorHorasNumero = parseFloat(ValorHoras);
+
+            var quantidadeDeHorasNumero = parseFloat(quantidadeDeHoras);
+
+            var salario = ValorHorasNumero * quantidadeDeHorasNumero;
+
+            var mensagem = "O pagamento para " + NomeFuncionario + "Deve ser de R$ " + salario;
+
+            alert(mensagem);
+
+        }
+
+    </script>
+
+</body>
+</html>

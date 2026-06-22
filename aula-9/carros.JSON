@@ -1,0 +1,9 @@
+{
+  "carro": {
+    "marca": "Honda",
+    "modelo": "fit",
+    "placa": "DEX-2333",
+    "cor": "preto",
+    "anoFabricacao": 2007
+  }
+}

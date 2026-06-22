@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>cadastro</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="cadastro.css" />
+
+
+</head>
+<body>
+<div class="container">
+    <div class="box">
+        <h1>cadastro</h1>
+        <img height="50" src="" />
+
+        <form>
+
+            <div class="row">
+
+                <div class="left">
+                    <label for="txtNome" .>nome:</label>
+                    <input type="text" class="input-field" id="txtnome" />
+
+                </div>
+
+                <div class="right">
+                    <label for="txtSobrenome">Sobrenome</label>
+                    <input type="text" class="input-field" id="txtSobrenome" />
+                </div>
+
+            </div>
+
+
+            <div class="row">
+
+                <div class="left">
+                    <label for="txtEmail">Email</label>
+                    <input type="text" class="input-field" id="txtEmail" />
+                </div>
+
+                <div class="right">
+                    <label for="txtTelefone">Telefone</label>
+                    <input type="text" class="input-field" id="txtTelefone" />
+
+                </div>
+
+            </div>
+
+
+
+            <div class="row">
+
+                <div class="left">
+                    <label for="txtSobrenome">Genero</label>
+                    <select id="slcGenero" class="input-field">
+                        <option>prefiro não informar</option>
+                        <option>masculino</option>
+                        <option>feminino</option>
+                    </select>
+                </div>
+
+                <div class="right">
+                    <label for="txtSenha">Senha</label>
+                    <input type="password" class="input-field" id="txtSenha" />
+                </div>
+
+            </div>
+
+
+            <div class="row">
+                <button id="btn1">cadastra-se</button>
+            </div>
+
+
+
+        </form>
+
+        <span id="spnErro" class="erro"></span>
+
+        <p>Não possui conta  <a href="login.html">faça login</a></p>
+
+    </div>
+</div>
+
+    <script src="cadastro.js"></script>
+ 
+</body>
+</html>

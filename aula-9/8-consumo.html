@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>consumo</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>consumo</h1>
+
+            <p></p>
+
+            <label for="txt1">Digite a distancia percorrida (em km):</label>
+
+            <input type="number" id="txtDistanciaEmKm">
+
+            <label for="txt1">Digite o total de combustivel gastos (em Litros):</label>
+
+            <input type="number" id="txtTotalDeCombustivel">
+
+
+
+            <button onclick="botao_click()">Botão</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var distanciaPecorrida = document.getElementById("txtDistanciaEmKm").value;
+
+            var TotalDecombustivel = document.getElementById("txtTotalDeCombustivel").value;
+
+            var distanciaPecorridaNumero = parseFloat(distanciaPecorrida);
+
+            var TotalDecombustivelNumero = parseFloat(TotalDecombustivel);
+
+            var consumo = distanciaPecorridaNumero / TotalDecombustivelNumero;
+
+            var mensagem = "O consumo medio do veiculo é " + consumo + "Km por litro ";
+            alert(mensagem);
+
+
+
+        }
+
+    </script>
+
+</body>
+</html>

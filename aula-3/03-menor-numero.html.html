@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>menor numero</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>menor numero</h1>
+
+            <p>Digite 3 numeros abaixo e descubra o menor numero</p>
+
+            <label for="txt1">numero 1:</label>
+
+            <input type="number" id="txtNumero1">
+
+            <label for="txt1">numero 2:</label>
+
+            <input type="number" id="txtNumero2">
+
+            <label for="txt1">numero 3:</label>
+
+            <input type="number" id="txtNumero3">
+
+            <button onclick="botao_click()">Botão</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var Numero1Texto = document.getElementById("txtNumero1").value;
+
+            var Numero2Texto = document.getElementById("txtNumero2").value;
+
+            var Numero3Texto = document.getElementById("txtNumero3").value;
+
+            var Numero1 = parseFloat(Numero1Texto);
+
+            var Numero2 = parseFloat(Numero2Texto);
+
+            var Numero3 = parseFloat(Numero3Texto);
+
+            if (Numero1 < Numero2 && Numero1 < Numero3) {
+                alert("o menor numero é o " + Numero1);
+            }
+
+            else if (Numero2 < Numero1 && Numero2 < Numero3) {
+                alert("o menor numero é o " + Numero2);
+
+            }
+            else if (Numero3 < Numero1 && Numero3 < Numero2) {
+                alert(" o menor numero é o " + Numero3);
+            }
+
+
+        }
+
+    </script>
+
+</body>
+</html>

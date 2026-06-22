@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Terreno</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Título</h1>
+
+            <p>Parágrafo</p>
+
+            <label for="txt1"> digite a largura do terreno:</label>
+
+            <input type="number" id="txtlargura">
+
+            <label for="txt1">digite o comprimento do terreno:</label>
+
+            <input type="number" id="txtcomprimento">
+
+            <label for="txt1">digite o valor M2 terreno :</label>
+
+            <input type="number" id="txtvalorM2">
+
+
+
+            <button onclick="botao_click()">calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            //você irá programar aqui!
+            var largura = document.getElementById("txtlargura").value;
+
+            var comprimento = document.getElementById("txtcomprimento").value;
+
+            var valorM2 = document.getElementById("txtvalorM2").value;
+
+            var larguraNumero = parseFloat(largura);
+
+            var comprimentoNumero = parseFloat(comprimento);
+
+            var valorM2Numero = parseFloat(valorM2);
+
+            var area = Math.round(larguraNumero * comprimentoNumero);
+
+            var valor = Math.round(area * valorM2Numero);
+
+            var mensagem1 = "A area do terreno é de " + area + "m2";
+
+            var mensagem2 = "O valor do terreno é de R$ " + valor;
+
+            alert(mensagem1);
+
+            alert(mensagem2);
+
+
+
+        }
+
+    </script>
+
+</body>
+</html>

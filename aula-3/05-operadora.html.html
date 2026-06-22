@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>operadora</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>operadora</h1>
+
+            <p>Digite a quantidade de consumo </p>
+
+            <label for="txt1">Minutos Consumidos:</label>
+            
+            <input type="text" id="txtMinutosConsumidos">
+
+            <button onclick="botao_click()">calcular</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var minutosConsumidosTexto = document.getElementById("txtMinutosConsumidos").value;
+
+            var minutosConsumidos = parseFloat(minutosConsumidosTexto);
+
+            var PlanoMinutos = 100;
+
+            var valorMinutoExcedente = 2;
+
+            var valorTotal;
+
+            var valorPlano = 50;
+
+            if (minutosConsumidos > PlanoMinutos) {
+
+                var minutosExcedentes = minutosConsumidos - PlanoMinutos;
+
+                var valorExcedente = minutosExcedentes * valorMinutoExcedente;
+
+                valorTotal = valorPlano + valorExcedente;
+
+            }
+
+            else {
+
+                valorTotal = valorPlano;
+            }
+
+            alert("O valor total da sua fatura sera de R$ " + valorTotal);
+
+        }
+
+    </script>
+
+</body>
+</html>

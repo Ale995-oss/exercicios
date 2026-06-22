@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Troco</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Troco</h1>
+
+            <p></p>
+
+            <label for="txt1">Digite o preço unitario do produto:</label>
+
+            <input type="number" id="txtPrecoUnitario">
+
+            <label for="txt1">Digite a Quantidade de unidades compradas:</label>
+
+            <input type="number" id="txtQuantidade">
+
+            <label for="txt1">Digite o valor dado pelo cliente:</label>
+
+            <input type="number" id="txtValorDadocliente">
+
+
+            <button onclick="botao_click()">Botão</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        function botao_click() {
+
+            var precoUnitario = document.getElementById("txtPrecoUnitario").value;
+
+            var Quantidade = document.getElementById("txtQuantidade").value;
+
+            var ValorDadocliente = document.getElementById("txtValorDadocliente").value;
+
+            var precoUnitarioNumero = parseFloat(precoUnitario);
+
+            var QuantidadeNumero= parseFloat(Quantidade);
+
+            var ValorDadoclienteNumero = parseFloat(ValorDadocliente);
+
+            var ValorTotal = precoUnitarioNumero * QuantidadeNumero;
+
+            var troco = ValorDadoclienteNumero - ValorTotal;
+
+            var mensagem = "o valor do cliente é de R$ " + troco;
+
+            alert(mensagem);
+
+
+        }
+
+    </script>
+
+</body>
+</html>
